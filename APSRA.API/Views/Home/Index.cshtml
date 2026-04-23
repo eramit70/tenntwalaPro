@@ -1,0 +1,46 @@
+@model IEnumerable<APSRA.Domain.Entities.Company>
+@{
+    ViewData["Title"] = "Platform Dashboard";
+}
+
+<div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 2rem;">
+    <div>
+        <h1 style="margin: 0; color: var(--primary);">Platform Dashboard</h1>
+        <p style="color: #666; margin: 0.5rem 0 0 0;">Manage companies and onboarding</p>
+    </div>
+    <a asp-action="RegisterCompany" class="btn btn-primary" style="text-decoration: none; display: inline-block;">+ Register New Company</a>
+</div>
+
+<div style="background: var(--white); border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.05); overflow: hidden;">
+    <table style="width: 100%; border-collapse: collapse; text-align: left;">
+        <thead style="background: #F8F9FA; border-bottom: 2px solid #EEE;">
+            <tr>
+                <th style="padding: 1.2rem; color: #555;">Company Name</th>
+                <th style="padding: 1.2rem; color: #555;">Contact</th>
+                <th style="padding: 1.2rem; color: #555;">Email</th>
+                <th style="padding: 1.2rem; color: #555;">Joined Date</th>
+                <th style="padding: 1.2rem; color: #555; text-align: right;">Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            @if (!Model.Any())
+            {
+                <tr>
+                    <td colspan="5" style="padding: 3rem; text-align: center; color: #999; font-style: italic;">No companies registered yet.</td>
+                </tr>
+            }
+            @foreach (var item in Model)
+            {
+                <tr style="border-bottom: 1px solid #EEE; transition: background 0.2s;" onmouseover="this.style.background='#FBFBFB'" onmouseout="this.style.background='transparent'">
+                    <td style="padding: 1.2rem; font-weight: 600;">@item.Name</td>
+                    <td style="padding: 1.2rem;">@item.ContactNumber</td>
+                    <td style="padding: 1.2rem;">@item.Email</td>
+                    <td style="padding: 1.2rem; color: #666;">@item.CreatedAt.ToString("MMM dd, yyyy")</td>
+                    <td style="padding: 1.2rem; text-align: right;">
+                        <button style="background: none; border: none; color: var(--primary); font-weight: 600; cursor: pointer;">Manage</button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,15 @@
+E:\TentWalaPro\APSRA.Domain\bin\Debug\net9.0\APSRA.Domain.deps.json
+E:\TentWalaPro\APSRA.Domain\bin\Debug\net9.0\APSRA.Domain.dll
+E:\TentWalaPro\APSRA.Domain\bin\Debug\net9.0\APSRA.Domain.pdb
+E:\TentWalaPro\APSRA.Domain\bin\Debug\net9.0\APSRA.Shared.dll
+E:\TentWalaPro\APSRA.Domain\bin\Debug\net9.0\APSRA.Shared.pdb
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Domain.csproj.AssemblyReference.cache
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Domain.GeneratedMSBuildEditorConfig.editorconfig
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Domain.AssemblyInfoInputs.cache
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Domain.AssemblyInfo.cs
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Domain.csproj.CoreCompileInputs.cache
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Do.7A293ABD.Up2Date
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Domain.dll
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\refint\APSRA.Domain.dll
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\APSRA.Domain.pdb
+E:\TentWalaPro\APSRA.Domain\obj\Debug\net9.0\ref\APSRA.Domain.dll

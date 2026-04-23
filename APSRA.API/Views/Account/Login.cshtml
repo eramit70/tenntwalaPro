@@ -1,0 +1,43 @@
+@model APSRA.API.Models.Account.LoginViewModel
+@{
+    ViewData["Title"] = "Platform Admin Login";
+    Layout = "_Layout";
+}
+
+<div style="display: flex; justify-content: center; align-items: center; min-height: 70vh;">
+    <div style="background: var(--white); padding: 3rem; border-radius: 20px; box-shadow: 0 20px 40px rgba(0,0,0,0.1); width: 100%; max-width: 450px;">
+        <h2 style="text-align: center; margin-bottom: 0.5rem; color: var(--primary);">Welcome Back</h2>
+        <p style="text-align: center; color: #666; margin-bottom: 2rem;">Platform Administrator Login</p>
+
+        <form asp-action="Login" method="post">
+            <div asp-validation-summary="ModelOnly" style="color: #D32F2F; background: #FFEBEE; padding: 1rem; border-radius: 8px; margin-bottom: 1.5rem; font-size: 0.9rem;"></div>
+
+            <div style="margin-bottom: 1.5rem;">
+                <label asp-for="Username" style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #555;">Username</label>
+                <input asp-for="Username" style="width: 100%; padding: 0.8rem; border: 2px solid #EEE; border-radius: 10px; font-size: 1rem; transition: border-color 0.2s;" placeholder="e.g. amit" />
+                <span asp-validation-for="Username" style="color: #D32F2F; font-size: 0.8rem;"></span>
+            </div>
+
+            <div style="margin-bottom: 1.5rem;">
+                <label asp-for="Password" style="display: block; margin-bottom: 0.5rem; font-weight: 600; color: #555;">Password</label>
+                <input asp-for="Password" style="width: 100%; padding: 0.8rem; border: 2px solid #EEE; border-radius: 10px; font-size: 1rem;" placeholder="••••••••" />
+                <span asp-validation-for="Password" style="color: #D32F2F; font-size: 0.8rem;"></span>
+            </div>
+
+            <div style="display: flex; align-items: center; margin-bottom: 2rem;">
+                <input asp-for="RememberMe" style="margin-right: 0.5rem; width: 18px; height: 18px;" />
+                <label asp-for="RememberMe" style="font-size: 0.9rem; color: #666;">Remember this device</label>
+            </div>
+
+            <button type="submit" style="width: 100%; background: linear-gradient(135deg, var(--primary) 0%, var(--secondary) 100%); color: white; border: none; padding: 1rem; border-radius: 10px; font-size: 1.1rem; font-weight: 700; cursor: pointer; transition: transform 0.2s;">
+                Sign In to Dashboard
+            </button>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validate/1.19.3/jquery.validate.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-validation-unobtrusive/3.2.12/jquery.validate.unobtrusive.min.js"></script>
+}

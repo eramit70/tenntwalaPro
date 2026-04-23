@@ -1,0 +1,20 @@
+@{
+    ViewData["Title"] = "Access Denied";
+}
+
+<div style="display: flex; justify-content: center; align-items: center; min-height: 70vh; text-align: center;">
+    <div style="background: var(--white); padding: 3rem; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); max-width: 500px;">
+        <div style="font-size: 4rem; margin-bottom: 1rem;">🔒</div>
+        <h1 style="color: #D32F2F; margin-bottom: 1rem;">Access Denied</h1>
+        <p style="color: #666; margin-bottom: 2rem; line-height: 1.6;">
+            You do not have permission to view this page. You are logged in as a <strong>Business Admin</strong>, but this area is reserved for the <strong>Platform Owner</strong>.
+        </p>
+        
+        <div style="display: flex; gap: 1rem; justify-content: center;">
+            <a href="/" style="background: var(--primary); color: white; text-decoration: none; padding: 0.8rem 1.5rem; border-radius: 8px; font-weight: 600;">Back to My Dashboard</a>
+            <form asp-controller="Account" asp-action="Logout" method="post" style="display: inline;">
+                <button type="submit" style="background: #EEE; color: #333; border: none; padding: 0.8rem 1.5rem; border-radius: 8px; font-weight: 600; cursor: pointer;">Log Out</button>
+            </form>
+        </div>
+    </div>
+</div>

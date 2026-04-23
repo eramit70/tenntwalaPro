@@ -1,0 +1,11 @@
+E:\TentWalaPro\APSRA.Shared\bin\Debug\net9.0\APSRA.Shared.deps.json
+E:\TentWalaPro\APSRA.Shared\bin\Debug\net9.0\APSRA.Shared.dll
+E:\TentWalaPro\APSRA.Shared\bin\Debug\net9.0\APSRA.Shared.pdb
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\APSRA.Shared.GeneratedMSBuildEditorConfig.editorconfig
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\APSRA.Shared.AssemblyInfoInputs.cache
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\APSRA.Shared.AssemblyInfo.cs
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\APSRA.Shared.csproj.CoreCompileInputs.cache
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\APSRA.Shared.dll
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\refint\APSRA.Shared.dll
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\APSRA.Shared.pdb
+E:\TentWalaPro\APSRA.Shared\obj\Debug\net9.0\ref\APSRA.Shared.dll

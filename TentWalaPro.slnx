@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="APSRA.API/APSRA.API.csproj" />
+  <Project Path="APSRA.Application/APSRA.Application.csproj" />
+  <Project Path="APSRA.Domain/APSRA.Domain.csproj" />
+  <Project Path="APSRA.Infrastructure/APSRA.Infrastructure.csproj" />
+  <Project Path="APSRA.Shared/APSRA.Shared.csproj" />
+</Solution>
